@@ -11,32 +11,32 @@ Code: MIT license. Art, audio, and lore: CC BY-NC 4.0.
 
 ## Start Here
 
-- [[Game-Design]] — 1v4 asymmetry, gameplay loop, accessibility
+- [[Game Design]] — 1v4 asymmetry, gameplay loop, accessibility
   requirements, and control scheme
 - [[Contributing]] — how to join as a developer, artist, or writer;
   rev-share point system; externship structure
-- [[Canon-and-Characters]] — Violet, the Coroner, the Witness, the
+- [[Canon and Characters]] — Violet, the Coroner, the Witness, the
   Clerk, the Undertaker; origin story; season arcs
 
 ---
 
 ## Lore & World
 
-- [[Mythic-Spine]] — the cross-cultural mythic thread connecting
+- [[Mythic Spine]] — the cross-cultural mythic thread connecting
   Violet to Blodeuwedd, Lilith, Medusa, Rangda, and La Llorona;
   why the 1v4 asymmetry is the owl-at-threshold mechanic
-- [[Origin-Story]] — Violet's arc from forensics intern to hunter;
+- [[Origin Story]] — Violet's arc from forensics intern to hunter;
   Sophia, Solomon, and the night everything changed
-- [[The-Guilty]] — the Coroner, the Witness, the Clerk, the
+- [[The Guilty]] — the Coroner, the Witness, the Clerk, the
   Undertaker; alliance origin; motivations and roles
 
 ---
 
 ## Technical
 
-- [[Discord-Server-Structure]] — channel map, role routing, CSI
+- [[Discord Server Structure]] — channel map, role routing, CSI
   debriefing intake flow, Violet_88 and Pennywise bot setup
-- [[Bot-Architecture]] — violet_bot.py, violetCardsAI.js,
+- [[Bot Architecture]] — violet_bot.py, violetCardsAI.js,
   violetAI.js; the sewers-and-shadows-bot (github.com/ibloud/sewers-and-shadows-bot)
 - [[Roadmap]] — Phase 1 jam prototype (1v1), Phase 2 early access
   (1v4 online), Phase 3 franchise/console
