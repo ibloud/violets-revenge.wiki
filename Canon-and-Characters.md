@@ -35,11 +35,11 @@ Physical enforcer and cleanup. Loyal out of belonging, not belief.
 
 # Supporting Cast
 
-## The Police Liaison: shows up for Violet without requiring performance in return; models non-transactional presence before she is capable of it herself.
+- The Police Liaison: shows up for Violet without requiring performance in return; models non-transactional presence before she is capable of it herself.
 
-## The Guardian: raised Violet; has no name yet; addiction to sweets as her personal tell; shares a love of Halloween with Violet as a bonding ritual; the office-plant memorial Easter egg originates from her.
+- The Guardian: raised Violet; has no name yet; addiction to sweets as her personal tell; shares a love of Halloween with Violet as a bonding ritual; the office-plant memorial Easter egg originates from her.
 
-## Sophia and Solomon: Violet's colleague (pregnant) and her twin brother; die and go unclaimed; Violet buries them.
+- Sophia and Solomon: Violet's colleague (pregnant) and her twin brother; die and go unclaimed; Violet buries them.
 
 # Related Pages
 
