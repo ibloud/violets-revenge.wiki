@@ -4,7 +4,7 @@ work for concerts, conventions, and Halloween events.
 
 ---
 
-Violet — Jersey 88
+## Violet — Jersey 88
 
 The full build:
 Cream or white varsity jacket, number 88 in purple on the
@@ -28,7 +28,7 @@ Rewind Vintage, Corner Store Vintage, Time Bomb Vintage
 
 ---
 
-The Coroner
+## The Coroner
 
 Distressed white medical examiner coat over dark clothes.
 A name badge reading CORONER — CASE CLOSED. A small
@@ -41,7 +41,7 @@ He believes he is the authority in every room he enters.
 
 ---
 
-PIXIE
+## PIXIE
 
 All deep navy — structured coat or blazer, dark trousers.
 A structured leather satchel. A lanyard with a glowing or
@@ -55,7 +55,7 @@ QR code on the back linking to duet.loptrlab.com
 
 ---
 
-Image Prompts for Reference Art
+# Image Prompts for Reference Art
 
 Violet concert build:
 A young Black woman in her early 20s stands in a dim concert
@@ -81,7 +81,7 @@ Painterly, amber and deep shadow. No text.
 
 ---
 
-Related Pages
+# Related Pages
 
 [[Canon and Characters]] — full character profiles and lore
 [[Mythic Spine]] — the mythic foundation for each character
