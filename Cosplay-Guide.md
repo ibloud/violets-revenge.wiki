@@ -83,5 +83,5 @@ Painterly, amber and deep shadow. No text.
 
 # Related Pages
 
-[[Canon and Characters]] — full character profiles and lore
-[[Mythic Spine]] — the mythic foundation for each character
+- [[Canon and Characters]] — full character profiles and lore
+- [[Mythic Spine]] — the mythic foundation for each character
