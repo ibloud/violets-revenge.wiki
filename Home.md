@@ -57,4 +57,8 @@ The Veiled Dominion board is in another room.
 
 ---
 
+## Community
+
+- [[Cosplay Guide]] — character reference builds for Violet, the Coroner, and PIXIE
+
 *It's Violet's Revenge. Jersey #88. She was always ready for war.*
