@@ -17,6 +17,8 @@ Code: MIT license. Art, audio, and lore: CC BY-NC 4.0.
   rev-share point system; externship structure
 - [[Canon and Characters]] — Violet, the Coroner, the Witness, the
   Clerk, the Undertaker; origin story; season arcs
+- [[Music and Licensing]] — non-canonical soundtrack references,
+  rights-clearance workflow, and current do-not-use status
 
 ---
 
